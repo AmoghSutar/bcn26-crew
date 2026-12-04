@@ -196,6 +196,15 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;margin:0}
 .crew-list .av{width:52px;height:52px;border-radius:50%;overflow:hidden;margin:0 auto 4px}
 .crew-list .av svg{width:100%;height:100%;display:block}
 .crew-list small{display:block;color:var(--muted)}
+.rmodal{position:fixed;inset:0;background:rgba(20,20,31,.45);display:flex;align-items:center;justify-content:center;z-index:200;padding:20px}
+.rbox{background:#fff;border-radius:22px;padding:20px;width:100%;max-width:340px;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+.rbox h3{margin:0 0 6px;font-family:"Bricolage Grotesque",sans-serif;font-size:20px}
+.rbox p{margin:0 0 12px;color:#555;font-size:14px}
+.rbox input{width:100%;box-sizing:border-box;border:2px solid #E6E6E0;border-radius:14px;padding:12px 14px;font-size:16px;outline:none}
+.rbox input:focus{border-color:#14141F}
+.rerr{color:#E5484D!important;font-weight:600;min-height:18px;margin:6px 0 4px!important}
+.rrow{display:flex;gap:8px;justify-content:flex-end}.rrow .btn2{margin-top:0}
+.rgo{background:#E5484D;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;font-size:13px}
 .btn2{margin-top:10px;background:#F1F1EC;border-radius:999px;padding:10px 14px;font-weight:700;font-size:13px}
 
 /* toast */
@@ -699,18 +708,47 @@ async function initSync(){
     const A=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js");
     const D=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js");
     const app=A.initializeApp(FIREBASE_CONFIG); const db=D.getDatabase(app);
-    fb={db,ref:D.ref,set:D.set,ts:D.serverTimestamp};
+    fb={db,ref:D.ref,set:D.set,update:D.update,ts:D.serverTimestamp};
     D.onValue(D.ref(db,"ticks"), snap=>{ applyRemote(clean(snap.val())); mode="live"; render(); },
       err=>{ console.warn(err); mode="local"; loadLocal(); render(); });
   }catch(e){ console.warn("Firebase failed",e); mode="local"; loadLocal(); render(); }
 }
 function applyRemote(next){
+  if(!firstSnap && Object.keys(ticks).length && !Object.keys(next).length){ celebrated.clear(); toast(null,"All ticks were reset 🧹"); }
   if(!firstSnap){
     for(const k of Object.keys(next)){ if(!ticks[k] && next[k].by!==me){ toast(next[k].by, `ticked “${cpTitle(k)}”`); } }
   }
   ticks=next; firstSnap=false; checkCelebrate(false);
 }
 function cpTitle(k){ for(const m of MISSIONS) for(const c of m.cps) if(cpKey(m,c)===k) return c.t; return ""; }
+
+/* ================= password reset ================= */
+const RESET_HASH="ecdb95ff630e5c10597583d7d4e570a63bdad3d9b9cf8385c47dd2899b42d9ac";
+async function sha256(t){ const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""); }
+function openReset(){
+  let m=$("#resetM"); if(m) m.remove();
+  m=document.createElement("div"); m.id="resetM"; m.className="rmodal";
+  const n=Object.keys(ticks).length;
+  m.innerHTML=`<div class="rbox" role="dialog" aria-label="Reset all ticks"><h3>🧹 Reset all ticks?</h3>
+    <p>This clears <b>${n}</b> tick${n===1?"":"s"} for the whole crew. It can't be undone.</p>
+    <input id="rpw" type="password" placeholder="Password" autocomplete="off">
+    <p class="rerr" id="rerr"></p>
+    <div class="rrow"><button class="btn2" id="rno">Cancel</button><button class="rgo" id="ryes">Reset</button></div></div>`;
+  document.body.appendChild(m);
+  const close=()=>m.remove(); $("#rno").onclick=close; m.onclick=e=>{ if(e.target===m) close(); };
+  const go=async()=>{
+    const ok=(await sha256($("#rpw").value.trim().toLowerCase()))===RESET_HASH;
+    if(!ok){ $("#rerr").textContent="Wrong password"; $("#rpw").select(); return; }
+    const keys=Object.keys(ticks);
+    if(mode==="live"&&fb){
+      const upd={}; keys.forEach(k=>upd[k]=null);
+      try{ if(keys.length) await fb.update(fb.ref(fb.db,"ticks"),upd); }catch(e){ console.warn(e); $("#rerr").textContent="Couldn't reset. Check your connection."; return; }
+    }
+    ticks={}; if(mode!=="live") saveLocal(); celebrated.clear(); close(); render(); if(sheetIdx!==null) renderSheet(); toast(null,"All ticks reset 🧹");
+  };
+  $("#ryes").onclick=go; $("#rpw").onkeydown=e=>{ if(e.key==="Enter") go(); };
+  setTimeout(()=>$("#rpw").focus(),50);
+}
 
 function toggle(k){
   if(!me){ openWho(); return; }
@@ -765,7 +803,7 @@ function render(){
   app.innerHTML=h;
   app.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openSheet(+b.dataset.open));
   $("#meBtn").onclick=openWho;
-  app.querySelectorAll("[data-reset]").forEach(b=>b.onclick=()=>{ if(mode!=="live"){ ticks={}; saveLocal(); celebrated.clear(); render(); } });
+  app.querySelectorAll("[data-reset]").forEach(b=>b.onclick=openReset);
 }
 
 /* ================= map ================= */
@@ -842,7 +880,7 @@ function renderIntel(){
     <div class="kv"><span>Hostel late arrival</span><b>hola@unitehostel.com</b></div></section>
   <section class="icard"><h3>👥 The crew</h3><div class="crew-list">${CREW.map(n=>`<div><div class="av">${avatar(n)}</div><b>${esc(n)}</b>${n===LEAD?`<span class="lead">LEAD</span>`:""}<small>${counts[n]} ticks</small></div>`).join("")}</div>
     <button class="btn2" id="switchBtn2" onclick="openWho()">Switch person</button>
-    ${mode!=="live"?`<button class="btn2" data-reset="1">Reset test ticks</button>`:""}</section>`;
+    <button class="btn2" data-reset="1">🔒 Reset all ticks</button></section>`;
 }
 
 /* ================= sheet ================= */
