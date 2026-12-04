@@ -313,7 +313,7 @@ const ACTS = [
   {id:0, title:"Departure", sub:"Sun 6 Dec · Dortmund → BCN"},
   {id:1, title:"Act I · Waterfront", sub:"Sun 6 Dec"},
   {id:2, title:"Act II · Gaudí & Sunset", sub:"Mon 7 Dec"},
-  {id:3, title:"Act III · Gothic, Summit & Home", sub:"Tue 8 Dec · public holiday"}
+  {id:3, title:"Act III · Gothic, Bunkers & Home", sub:"Tue 8 Dec · public holiday"}
 ];
 
 const MISSIONS = [
@@ -437,17 +437,18 @@ const MISSIONS = [
   food:{em:"🦐", place:"Bar Boqueria", where:"Stalls 218–223 · Mon till 20:30", order:["Gambas a la plancha (grilled prawns)","Croquetas","Pan con tomate","Fritura de pescado (mixed fried fish)"], drinks:"Caña or a glass of cava", price:"€18–25 pp", map:gm("Bar Boqueria Mercat de la Boqueria"), alt:"Cheaper: fruit cups and juices €2–4, empanadas ~€3 from the stalls."},
   cost:"Food only", tip:"<b>Stalls start closing around 20:00,</b> so head straight in. Home: walk 10 min to Jaume I, then L4 to Ciutadella | Vila Olímpica."},
 
-{ id:"m13", act:3, title:"Gothic Dawn", day:"Tue 8 Dec", time:"07:30 – 09:45", art:"cathedral", sky:"dawn", ll:[41.3840,2.1762], place:"Barcelona Cathedral",
-  legs:[{m:"walk", t:"Hostel → Ciutadella | Vila Olímpica", d:"~7 min"},{m:"metro", line:"L4", t:"→ Jaume I", d:"3 stops"}],
+{ id:"m13", act:3, title:"Gothic Dawn", day:"Tue 8 Dec", time:"08:30 – 10:00", art:"cathedral", sky:"sunrise", ll:[41.3840,2.1762], place:"Barcelona Cathedral",
+  legs:[{m:"walk", t:"Check out with all bags → Ciutadella | Vila Olímpica", d:"~7 min"},{m:"metro", line:"L4", t:"→ Jaume I", d:"3 stops"}],
   live:route("Unite Hostel Barcelona","Barcelona Cathedral"),
   cps:[
+    {id:"f", t:"Checked out, all bags with us 🎒"},
     {id:"a", t:"Cathedral façade", i:{h:"Barcelona Cathedral", b:"Built 1298–1448 over an older church. The ornate front is newer, finished in 1890, and the central spire was added in 1913. The cloister keeps 13 white geese, one for each year of Saint Eulàlia's life."}},
     {id:"b", t:"Pont del Bisbe, the little bridge", i:{h:"Pont del Bisbe", b:"It looks medieval but was built in 1928. Legend says a skull with a dagger is hidden in the carvings, and spotting it brings bad luck. Or good luck, depending on who tells the story."}},
     {id:"c", t:"Plaça Reial lampposts", i:{h:"Plaça Reial", b:"The six-armed lampposts (1879) were one of Gaudí's very first jobs, made just after he graduated."}},
     {id:"d", t:"Palau Güell from outside", i:{h:"Palau Güell", b:"Gaudí built this mansion (1886–1890) for his patron Eusebi Güell. Look up at the two parabolic gates and the iron Catalan shield between them."}},
     {id:"e", t:"Churros & chocolate"}],
   food:{em:"🍫", place:"La Pallaresa", where:"Carrer de Petritxol 11 · opens 09:00", order:["Churros con chocolate","Or a 'suizo' (hot chocolate with cream)"], drinks:"The chocolate is the drink", price:"€6–8 pp", map:gm("La Pallaresa Carrer de Petritxol 11")},
-  cost:"Free", tip:"<b>8 Dec is a public holiday.</b> Shops stay shut, but the streets are empty and perfect for photos before 09:00."},
+  cost:"Free", tip:"<b>Pack on Monday night.</b> We check out at 08:30 and don't come back to the hostel. The shared 10 kg bag: take turns, or drop it at a luggage-storage spot near Plaça de Catalunya (Radical Storage, Bounce, LuggageHero). <b>Leave for Sant Pau by 10:00.</b>"},
 
 { id:"m14", act:3, title:"Art Nouveau Hospital", day:"Tue 8 Dec", time:"10:30 – 11:45", art:"santpau", sky:"morning", ll:[41.4115,2.1745], place:"Sant Pau",
   legs:[{m:"metro", line:"L3", t:"Liceu → Diagonal", d:"2 stops"},{m:"metro", line:"L5", t:"Diagonal → Sant Pau | Dos de Maig", d:"4 stops"},{m:"walk", t:"→ main entrance", d:"~3 min"}],
@@ -458,27 +459,27 @@ const MISSIONS = [
     {id:"c", t:"Look down Av. de Gaudí to the Sagrada Família"}],
   cost:"€17 · ages 12–24 €12.60 · ✅ Booked (all 8)", tip:"<b>Booked for 10:30,</b> self-guided visit for all 8. Kedar has the confirmation e-mail, which you need on the day. Non-refundable. Under-25s: carry ID."},
 
-{ id:"m15", act:3, title:"Summit Run", day:"Tue 8 Dec", time:"12:00 – 14:45", art:"tibidabo", sky:"noon", ll:[41.4218,2.1190], place:"Tibidabo",
-  legs:[{m:"metro", line:"L5", t:"Sant Pau → Diagonal", d:"4 stops"},{m:"train", line:"FGC L7", t:"Provença → Av. Tibidabo", d:"~8 min · T-casual ✓"},{m:"bus", line:"196", t:"→ Plaça del Doctor Andreu", d:"~10 min · every 15 min"},{m:"funi", line:"Cuca de Llum", t:"Funicular to the summit", d:"~4 min"}],
-  live:route("Recinte Modernista de Sant Pau","Tibidabo"),
+{ id:"m15", act:3, title:"Bunker View", day:"Tue 8 Dec", time:"12:00 – 14:30", art:"bunkers", sky:"noon", ll:[41.4192,2.1617], place:"Bunkers del Carmel",
+  legs:[{m:"walk", t:"Sant Pau → Guinardó | Hospital de Sant Pau", d:"~5 min"},{m:"walk", t:"Up Carrer del Telègraf to the top", d:"~25 min uphill · lifts + escalators part of the way"}],
+  live:route("Recinte Modernista de Sant Pau","Bunkers del Carmel","walking"),
   cps:[
-    {id:"a", t:"Ride the Cuca de Llum funicular", i:{h:"Cuca de Llum", b:"Spain's first funicular opened here in 1901, the idea of Dr Salvador Andreu. The new glass 'firefly' cars arrived in 2021 and climb in about 4 minutes."}},
-    {id:"b", t:"Sagrat Cor temple", i:{h:"Temple of the Sacred Heart", b:"Enric Sagnier's church was built 1902–1961 on the 512 m summit. A lift to the terrace under the Christ statue costs about €8 and gives the best view in the city."}},
-    {id:"c", t:"Find the Sagrada Família from the top"},
-    {id:"d", t:"Lunch with a view"}],
-  food:{em:"🥘", place:"Masia Tibidabo", where:"Plaça del Tibidabo 3 · 11:00–17:00", order:["Rice dish or paella of the day","Or a bocadillo"], drinks:"Soft drink or caña", price:"€15–20 pp", map:gm("Masia Tibidabo"), alt:"Budget: pack sandwiches from a supermarket the night before."},
-  cost:"Funicular ticket + lift ~€8 (optional)", tip:"<b>Leave the top by 14:30 at the latest.</b> Getting back to the hostel takes about an hour."},
+    {id:"a", t:"Made it to the top 🥵"},
+    {id:"b", t:"360° view: sea, Sagrada, Montjuïc", i:{h:"Turó de la Rovira", b:"An anti-aircraft battery was built on this 262 m hill in 1937–38 to defend the city from bombing in the Spanish Civil War. After the war people built shacks here, and families lived on the hilltop until 1990. The city restored it as part of the history museum (MUHBA) in 2011."}},
+    {id:"c", t:"Spot the hostel by the sea"},
+    {id:"d", t:"Crew photo on the gun platform"}],
+  food:{em:"🥪", place:"Picnic at the top", where:"Buy it Monday evening: shops are shut on the 8th", order:["Bocadillos or supermarket sandwiches","Crisps and fruit"], drinks:"Water or soft drinks (no alcohol up here)", price:"€5–8 pp", map:gm("supermercado cerca de Unite Hostel Barcelona"), alt:"Want a hot lunch? Eat near Plaça de Catalunya before the Aerobús."},
+  cost:"Free", tip:"<b>It's a steep climb with bags,</b> so go slow. People live right below, so keep it quiet. <b>Start heading down by 14:30.</b>"},
 
-{ id:"m16", act:3, title:"Grab & Go", day:"Tue 8 Dec", time:"15:00 – 17:00", art:"bags", sky:"afternoon", ll:[41.3910,2.1963], place:"Unite Hostel",
-  legs:[{m:"funi", line:"Cuca de Llum", t:"Down + bus 196", d:"~15 min"},{m:"train", line:"FGC L7", t:"Av. Tibidabo → Plaça de Catalunya", d:"~12 min"},{m:"metro", line:"L4", t:"Urquinaona → Ciutadella | Vila Olímpica", d:"3 stops, then 7 min walk"},{m:"bus", line:"A2", t:"Aerobús: Plaça de Catalunya → T2", d:"~35 min · ~€7.75"}],
-  live:route("Unite Hostel Barcelona","Barcelona Airport Terminal 2"),
+{ id:"m16", act:3, title:"Airport Run", day:"Tue 8 Dec", time:"14:30 – 16:15", art:"bags", sky:"afternoon", ll:[41.3870,2.1700], place:"Plaça de Catalunya",
+  legs:[{m:"walk", t:"Down to El Carmel metro", d:"~15 min"},{m:"metro", line:"L5", t:"El Carmel → Diagonal", d:"~10 min"},{m:"metro", line:"L3", t:"Diagonal → Catalunya", d:"2 stops"},{m:"bus", line:"A2", t:"Aerobús: Plaça de Catalunya → T2", d:"~35 min · every 5–10 min"}],
+  live:route("Bunkers del Carmel","Barcelona Airport Terminal 2"),
   cps:[
-    {id:"a", t:"Bags out of the lockers"},
+    {id:"a", t:"Shared bag collected (if stored)"},
     {id:"b", t:"Headcount 8/8 + passports"},
     {id:"c", t:"On the Aerobús to T2"}],
-  cost:"Locker €4–8 (share) · Aerobús ~€7.75", tip:"<b>Cheaper:</b> L4 to Passeig de Gràcia, then the R2 Nord train to the airport (covered by the T-casual)."},
+  cost:"Aerobús ~€7.75 · storage a few € (optional)", tip:"<b>Aim for the Aerobús by 15:45.</b> That puts us at T2 before 16:30, well ahead of the 18:55 flight. Cheaper: R2 Nord train from Passeig de Gràcia (covered by the T-casual)."},
 
-{ id:"m17", act:3, title:"Fly Home", day:"Tue 8 Dec", time:"17:00 – 21:15", art:"planehome", sky:"sunset",
+{ id:"m17", act:3, title:"Fly Home", day:"Tue 8 Dec", time:"16:30 – 21:15", art:"planehome", sky:"sunset",
   legs:[{m:"flight", line:"FR 2507", t:"BCN 18:55 → CGN 21:15", d:"2 h 20 · Ryanair"}],
   cps:[
     {id:"a", t:"Amogh drops the 10 kg bag (desk closes ~18:15)"},
@@ -681,6 +682,16 @@ const ART={
    <circle cx="160" cy="62" r="9" fill="#fff" stroke="#14141F" stroke-width="2"/><path d="M160 62 V56 M160 62 H165" stroke="#14141F" stroke-width="2"/>
    <path d="M146 170 V146 Q160 132 174 146 V170Z" fill="#7A3A2A"/>
    ${[[36,170],[290,170]].map(([x,y])=>`<g transform="translate(${x} ${y})"><rect x="-3" y="-26" width="6" height="26" fill="#8A5A3B"/><circle cx="0" cy="-34" r="16" fill="#5FB37E"/></g>`).join("")}`,
+ bunkers:()=>`<rect x="0" y="112" width="320" height="16" fill="#9CCBEA"/>
+   <path d="M0 128 H320 V160 H0Z" fill="#E4DED2"/>
+   ${Array.from({length:22},(_,i)=>`<rect x="${4+i*14.5}" y="${130+(i*7)%12}" width="10" height="${10+(i*5)%9}" rx="1.5" fill="${["#D6CEBF","#CFC6B5","#DDD5C8"][i%3]}"/>`).join("")}
+   <g fill="#B9AE98"><path d="M226 132 L229 96 L232 132Z"/><path d="M234 132 L238 88 L242 132Z"/><path d="M244 132 L248 84 L252 132Z"/><path d="M254 132 L257 94 L260 132Z"/><rect x="224" y="124" width="38" height="10" rx="2"/></g>
+   <path d="M0 200 V150 Q70 122 150 124 Q230 128 320 168 V200Z" fill="#C9B48A"/>
+   <path d="M0 200 V170 Q90 150 170 160 Q250 170 320 190 V200Z" fill="#B59E70"/>
+   <g class="bob"><rect x="44" y="128" width="78" height="14" rx="4" fill="#BDB8AE" stroke="#14141F" stroke-width="2"/>
+   <ellipse cx="158" cy="128" rx="26" ry="7" fill="#A9A49A" stroke="#14141F" stroke-width="2"/><ellipse cx="158" cy="126" rx="16" ry="3.5" fill="#8E897F"/>
+   <path d="M30 128 h110" stroke="#14141F" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+   ${[60,74,88,102].map((x,i)=>`<g transform="translate(${x} 116)"><circle r="4.5" fill="${["#FF5A5F","#3B5BFF","#FFD23F","#7CE0C3"][i]}"/><rect x="-3.5" y="4" width="7" height="8" rx="3" fill="#14141F"/></g>`).join("")}</g>`,
  tibidabo:()=>`<path d="M0 200 V150 Q80 70 160 66 Q240 70 320 140 V200Z" fill="#6DBE8B"/><path d="M0 200 V170 Q100 120 200 140 T320 160 V200Z" fill="#4FA574"/>
    <path d="M40 196 L150 82" stroke="#14141F" stroke-width="2" stroke-dasharray="4 4"/><g class="bob"><rect x="84" y="132" width="26" height="16" rx="5" fill="#C6F432" stroke="#14141F" stroke-width="2" transform="rotate(-46 97 140)"/></g>
    ${shadow(160,70,40)}<rect x="140" y="40" width="40" height="30" fill="#E8DCC6"/><rect x="180" y="44" width="8" height="26" fill="#CDBB9A"/>
@@ -907,11 +918,11 @@ function renderIntel(){
     <div class="kv"><span>City tax</span><b>€6.60 pp/night · card only</b></div>
     <div class="kv"><span>Lockers</span><b>€4–8 · bring a padlock</b></div>
     <div class="kv"><span>Nearest metro</span><b>L4 Ciutadella | Vila Olímpica</b></div></section>
-  <section class="icard"><h3>🎟️ Book ahead</h3><ul>
-    <li>Park Güell, Mon 09:30 slot · €18 · <a href="https://parkguell.barcelona/en" target="_blank" rel="noopener">parkguell.barcelona</a></li>
-    <li>Sagrada Família, Mon ~13:45 · €26 · <a href="https://sagradafamilia.org/en/tickets" target="_blank" rel="noopener">sagradafamilia.org</a></li>
-    <li>Sant Pau, Tue ~10:00 · €17 / €11.20 under 30 · <a href="https://santpaubarcelona.org/en/" target="_blank" rel="noopener">santpaubarcelona.org</a></li>
-    <li>Cuca de Llum funicular, Tue · <a href="https://www.tibidabo.cat/en" target="_blank" rel="noopener">tibidabo.cat</a></li></ul></section>
+  <section class="icard"><h3>🎟️ Tickets</h3><ul>
+    <li>✅ Park Güell · Mon 09:30 (entry closes 10:00) · 7 tickets · Kedar has them</li>
+    <li>✅ Sagrada Família · Mon 14:15 · 6 tickets in your own name, bring ID + student card · <a href="https://sagradafamilia.org/en/tickets" target="_blank" rel="noopener">buy more</a></li>
+    <li>✅ Sant Pau · Tue 10:30 · all 8 · Kedar has the e-mail</li>
+    <li>Bunkers del Carmel · free, no booking</li></ul></section>
   <section class="icard"><h3>🚇 Getting around</h3><ul>
     <li><b>T-casual</b> €13 = 10 trips. One per person. Metro, bus, FGC and the R2 Nord airport train.</li>
     <li>Not valid on the <b>Aerobús</b> (~€7.75) or the L9 airport metro.</li>
