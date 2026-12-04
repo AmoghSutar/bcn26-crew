@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FAFAF7">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="BCN 26">
 <title>BCN 26 · Quest Log</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +40,13 @@ h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;margin:0}
 .top-r{display:flex;align-items:center;gap:8px}
 .sync{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 10px}
 .dot{width:8px;height:8px;border-radius:50%;background:#F5A524;box-shadow:0 0 0 3px rgba(245,165,36,.18)}
+.sync.off .dot{background:#F5A524;box-shadow:0 0 0 3px rgba(245,165,36,.18)}
+.getapp{display:flex;align-items:center;gap:12px;margin-top:12px;width:100%;text-align:left;background:var(--card);border:1px dashed #CFCFC6;border-radius:var(--r2);padding:10px 12px;font-size:13px;color:var(--ink2)}
+.getapp img{width:38px;height:38px;border-radius:10px;flex:none}
+.getapp b{display:block;color:var(--ink);font-size:14px}
+.getapp .x{margin-left:auto;font-size:18px;color:var(--muted);padding:4px 6px}
+.appsteps{margin:8px 0 0;padding-left:18px;color:var(--ink2);font-size:13.5px}.appsteps li{margin:3px 0}
+.btnp{margin-top:10px;background:var(--ink);color:var(--lime);border-radius:999px;padding:11px 16px;font-weight:800;font-size:14px}
 .sync.live .dot{background:var(--ok);box-shadow:0 0 0 3px rgba(23,178,106,.18);animation:pulse 2s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 6px rgba(23,178,106,.0)}}
 .me-chip{width:40px;height:40px;border-radius:50%;border:2px solid var(--card);box-shadow:var(--shadow);overflow:hidden}
@@ -695,7 +709,9 @@ const LS_ME="bcn26.me", LS_TICKS="bcn26.ticks";
 const VALID=new Set(); MISSIONS.forEach(m=>m.cps.forEach(c=>VALID.add(cpKey(m,c))));
 let me=null; try{ me=localStorage.getItem(LS_ME); }catch(e){}
 if(me && !CREW.includes(me)) me=null;
-let ticks={}; let mode="local"; let fb=null; let celebrated=new Set(); let firstSnap=true;
+let ticks={}; let mode=FIREBASE_CONFIG?"live":"local"; let online=false; let fb=null;
+const LS_CACHE="bcn26.cache";
+if(FIREBASE_CONFIG){ try{ ticks=clean(JSON.parse(localStorage.getItem(LS_CACHE)||"{}")); }catch(e){} } let celebrated=new Set(); let firstSnap=true;
 
 function clean(raw){ const out={}; if(!raw||typeof raw!=="object") return out;
   for(const k of Object.keys(raw)){ const v=raw[k]; if(VALID.has(k)&&v&&CREW.includes(v.by)) out[k]={by:v.by, at:(typeof v.at==="number"?v.at:Date.now())}; } return out; }
@@ -709,9 +725,10 @@ async function initSync(){
     const D=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js");
     const app=A.initializeApp(FIREBASE_CONFIG); const db=D.getDatabase(app);
     fb={db,ref:D.ref,set:D.set,update:D.update,ts:D.serverTimestamp};
-    D.onValue(D.ref(db,"ticks"), snap=>{ applyRemote(clean(snap.val())); mode="live"; render(); },
-      err=>{ console.warn(err); mode="local"; loadLocal(); render(); });
-  }catch(e){ console.warn("Firebase failed",e); mode="local"; loadLocal(); render(); }
+    D.onValue(D.ref(db,".info/connected"), snap=>{ online=snap.val()===true; render(); });
+    D.onValue(D.ref(db,"ticks"), snap=>{ applyRemote(clean(snap.val())); mode="live"; try{ localStorage.setItem(LS_CACHE,JSON.stringify(ticks)); }catch(e){} render(); },
+      err=>{ console.warn(err); online=false; render(); });
+  }catch(e){ console.warn("Firebase failed (offline?)",e); online=false; render(); }
 }
 function applyRemote(next){
   if(!firstSnap && Object.keys(ticks).length && !Object.keys(next).length){ celebrated.clear(); toast(null,"All ticks were reset 🧹"); }
@@ -721,6 +738,28 @@ function applyRemote(next){
   ticks=next; firstSnap=false; checkCelebrate(false);
 }
 function cpTitle(k){ for(const m of MISSIONS) for(const c of m.cps) if(cpKey(m,c)===k) return c.t; return ""; }
+
+/* ================= install as app (PWA) ================= */
+let installEvt=null;
+const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); installEvt=e; render(); });
+window.addEventListener("appinstalled",()=>{ installEvt=null; toast(null,"Installed. Find BCN 26 on your home screen 📲"); render(); });
+async function doInstall(){ if(!installEvt) return; installEvt.prompt(); try{ await installEvt.userChoice; }catch(e){} installEvt=null; render(); }
+function installNudge(){
+  let off=false; try{ off=localStorage.getItem("bcn26.nudge")==="x"; }catch(e){}
+  if(isStandalone()||off) return "";
+  return `<button class="getapp" data-getapp="1"><img src="/icons/icon-192.png" alt=""><span><b>Get BCN 26 as an app</b>Home-screen icon, full screen, works offline</span><span class="x" aria-label="Hide">×</span></button>`;
+}
+function appCard(){
+  if(isStandalone()) return "";
+  let body;
+  if(installEvt) body=`<p style="margin:4px 0 0">One tap and it sits on your home screen like a normal app. Opens full screen and works without signal.</p><button class="btnp" data-install="1">📲 Install BCN 26</button>`;
+  else if(isIOS()) body=`<ol class="appsteps"><li>Open this page in <b>Safari</b></li><li>Tap the <b>Share</b> button (square with ↑)</li><li>Scroll down, tap <b>Add to Home Screen</b> → <b>Add</b></li></ol>`;
+  else body=`<ol class="appsteps"><li>Open this page in <b>Chrome</b></li><li>Tap the <b>⋮</b> menu (top right)</li><li>Tap <b>Install app</b> or <b>Add to Home screen</b></li></ol>`;
+  return `<section class="icard"><h3>📲 Get the app</h3>${body}</section>`;
+}
+if("serviceWorker" in navigator && (location.protocol==="https:"||location.hostname==="localhost")){ window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(e=>console.warn("SW",e))); }
 
 /* ================= password reset ================= */
 const RESET_HASH="ecdb95ff630e5c10597583d7d4e570a63bdad3d9b9cf8385c47dd2899b42d9ac";
@@ -775,7 +814,7 @@ function render(){
   const next=MISSIONS.find(m=>!isDone(m));
   const pct=totalC?doneC/totalC:0, C=2*Math.PI*26;
   let h=`<header class="top"><div class="logo">BCN<i>26</i></div><div class="top-r">
-    <div class="sync ${mode==="live"?"live":""}" title="${mode==="live"?"Synced with the crew":"Ticks are saved on this phone only"}"><span class="dot"></span>${mode==="live"?"Live":"Test mode"}</div>
+    <div class="sync ${mode==="live"?(online?"live":"off"):""}" title="${mode==="live"?(online?"Synced with the crew":"Offline: ticks sync when you're back online"):"Ticks are saved on this phone only"}"><span class="dot"></span>${mode==="live"?(online?"Live":"Offline"):"Test mode"}</div>
     <button class="me-chip" id="meBtn" aria-label="Switch person">${me?avatar(me):avatar("Amogh").replace("<svg","<svg style='filter:grayscale(1);opacity:.4'")}</button></div></header>`;
   if(tab==="quests"){
     h+=`<section class="hero"><div class="eyebrow">Operation Barcelona · 6–8 Dec</div>
@@ -784,6 +823,7 @@ function render(){
       <div class="hero-row"><div class="crew">${CREW.map(n=>`<div class="av" title="${esc(n)}">${avatar(n)}</div>`).join("")}</div>
       <div class="prog"><div class="stats"><strong>${doneM}/${totalM} missions done</strong>${doneC}/${totalC} checkpoints ticked by the crew</div>
       <div class="ring"><svg width="64" height="64"><circle cx="32" cy="32" r="26" stroke="#EFEFE8" stroke-width="7" fill="none"/><circle cx="32" cy="32" r="26" stroke="#17B26A" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pct)}" style="transition:stroke-dashoffset .5s"/></svg><b>${Math.round(pct*100)}%</b></div></div></div>
+      ${installNudge()}
       ${mode!=="live"?`<div class="banner">🧪 Test mode: ticks are saved on this phone only. Live sync turns on once the Firebase config is added.</div>`:""}
     </section>`;
     if(next){ const i=MISSIONS.indexOf(next); h+=`<button class="next" data-open="${i}"><div class="thumb">${artSVG(next)}</div><div><small>Up next · M${String(i+1).padStart(2,"0")}</small><h3>${esc(next.title)}</h3><div style="font-size:12px;color:#B9B9C8">${esc(next.day)} · ${esc(next.time)}</div></div><span class="go">Go →</span></button>`; }
@@ -804,6 +844,8 @@ function render(){
   app.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openSheet(+b.dataset.open));
   $("#meBtn").onclick=openWho;
   app.querySelectorAll("[data-reset]").forEach(b=>b.onclick=openReset);
+  app.querySelectorAll("[data-install]").forEach(b=>b.onclick=doInstall);
+  app.querySelectorAll("[data-getapp]").forEach(b=>b.onclick=e=>{ if(e.target.closest(".x")){ try{localStorage.setItem("bcn26.nudge","x")}catch(_){} render(); return; } tab="intel"; render(); window.scrollTo(0,0); });
 }
 
 /* ================= map ================= */
@@ -853,7 +895,7 @@ function renderMap(next){
 /* ================= intel ================= */
 function renderIntel(){
   const counts={}; CREW.forEach(n=>counts[n]=0); Object.values(ticks).forEach(v=>counts[v.by]++);
-  return `<section class="icard"><h3>✈️ Flights</h3>
+  return `${appCard()}<section class="icard"><h3>✈️ Flights</h3>
     <div class="kv"><span>Out · Sun 6 Dec</span><b>FR 2508 · CGN 11:25 → BCN 13:35</b></div>
     <div class="kv"><span>Back · Tue 8 Dec</span><b>FR 2507 · BCN 18:55 → CGN 21:15</b></div>
     <div class="kv"><span>Bags</span><b>Underseat 40×30×20 cm each + one shared 10 kg (Amogh)</b></div>
