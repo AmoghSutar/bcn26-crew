@@ -86,39 +86,50 @@ BEGIN:VEVENT
 UID:m05@bcn26-crew.netlify.app
 DTSTAMP:20261205T080000Z
 DTSTART:20261206T160000Z
-DTEND:20261206T174500Z
-SUMMARY:M05 · Born Lights
+DTEND:20261206T184500Z
+SUMMARY:M05 · Born & Christmas Lights
 LOCATION:Santa Maria del Mar\, Barcelona
-DESCRIPTION:ROUTE\n🚶 Arc de Triomf → El Born (~12 min)\n\nCHECKPOINT
- S\n☐ Basílica de Santa Maria del Mar\n☐ El Born Centre de Cultura\n
- ☐ Vermut stop\n\nFOOD 🍸 Bormuth · Plaça Comercial 1 · opens 13:00
+DESCRIPTION:💡 Christmas bonus: vermut at Bormuth around 18:00\, Christ
+ mas fair at the Cathedral around 18:45\, then be in Plaça de Sant Jaume 
+ for the 19:30 show with music. All free\, all within 10 minutes' walk.\nR
+ OUTE\n🚶 Arc de Triomf → El Born (~12 min)\n🚶 El Born → Cathedra
+ l (Christmas fair) (~8 min)\n🚶 Cathedral → Plaça de Sant Jaume (~3 
+ min)\n\nCHECKPOINTS\n☐ Basílica de Santa Maria del Mar\n☐ El Born Ce
+ ntre de Cultura\n☐ Vermut stop\n☐ 🎄 Fira de Santa Llúcia at the C
+ athedral\n☐ 🎄 Postals de Nadal light show\, Plaça de Sant Jaume (19
+ :30 with music)\n\nFOOD 🍸 Bormuth · Plaça Comercial 1 · opens 13:00
   daily\nOrder: Patatas bravas\, Chocos (fried cuttlefish)\, Croquetas de 
  bacalao (cod)\nDrinks: House vermut or a caña\nPrice: €8–12 pp\n\n
- 💶 Church inside ~€8 (optional)\n\n🗺️ Directions: https://www.go
- ogle.com/maps/dir/?api=1&origin=Arc%20de%20Triomf%20Barcelona&destination
- =Basilica%20of%20Santa%20Maria%20del%20Mar&travelmode=walking\n\n✅ Tick
-  it off in the app: https://bcn26-crew.netlify.app
+ 💶 Free · church inside ~€8 (optional)\n\n🗺️ Directions: https:
+ //www.google.com/maps/dir/?api=1&origin=Arc%20de%20Triomf%20Barcelona&des
+ tination=Basilica%20of%20Santa%20Maria%20del%20Mar&travelmode=walking\n\n
+ ✅ Tick it off in the app: https://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 END:VEVENT
 BEGIN:VEVENT
 UID:m06@bcn26-crew.netlify.app
 DTSTAMP:20261205T080000Z
-DTSTART:20261206T174500Z
-DTEND:20261206T193000Z
+DTSTART:20261206T185000Z
+DTEND:20261206T210000Z
 SUMMARY:M06 · Beach Night
 LOCATION:Barceloneta → Nova Icària\, Barcelona
-DESCRIPTION:ROUTE\n🚶 El Born → Barceloneta (~15 min)\n🚶 Seafront 
- → Nova Icària → hostel (~30 min along the beach)\n\nCHECKPOINTS\n☐
-  Dinner in Barceloneta\n☐ Golden fish at the Olympic Port\n☐ Nova Ic
- ària beach walk home\n\nFOOD 🍤 La Bombeta · Carrer de la Maquinista 
- 3 · open Sundays till midnight\nOrder: Bombas (potato bombs\, usually fi
- lled with minced meat)\, Patatas bravas\, Calamares a la romana\, Pimient
- os de padrón\nDrinks: Beer or sangria by the glass\nPrice: €15–20 pp
- \nAlt: Backup: Bar Jai-Ca\, Carrer de Ginebra 13 (classic cheap tapas\, o
- pen Sundays).\n\n💶 Food only\n\n🗺️ Directions: https://www.google
- .com/maps/dir/?api=1&origin=Santa%20Maria%20del%20Mar%20Barcelona&destina
- tion=La%20Bombeta%20Barcelona&travelmode=walking\n\n✅ Tick it off in th
- e app: https://bcn26-crew.netlify.app
+DESCRIPTION:💡 Dinner at 20:00 is normal in Spain. After dinner the bea
+ ch walk passes the golden fish and Port Olímpic's eight Christmas trees\
+ , and ends right at the hostel. Too tired? L4 Barceloneta → Ciutadella 
+ | Vila Olímpica is one stop.\nROUTE\n🚇 L4 · Jaume I → Barceloneta 
+ (1 stop · saves the legs)\n🚶 → La Bombeta (~8 min)\n🚶 Seafront 
+ → Port Olímpic → hostel (~30 min along the beach)\n\nCHECKPOINTS\n
+ ☐ Dinner in Barceloneta\n☐ Golden fish at the Olympic Port\n☐ 🎄 
+ Christmas trees & the giant present at Port Olímpic\n☐ Nova Icària be
+ ach walk home\n\nFOOD 🍤 La Bombeta · Carrer de la Maquinista 3 · ope
+ n Sundays till midnight\nOrder: Bombas (potato bombs\, usually filled wit
+ h minced meat)\, Patatas bravas\, Calamares a la romana\, Pimientos de pa
+ drón\nDrinks: Beer or sangria by the glass\nPrice: €15–20 pp\nAlt: B
+ ackup: Bar Jai-Ca\, Carrer de Ginebra 13 (classic cheap tapas\, open Sund
+ ays).\n\n💶 Food only\n\n🗺️ Directions: https://www.google.com/map
+ s/dir/?api=1&origin=Pla%C3%A7a%20de%20Sant%20Jaume%20Barcelona&destinatio
+ n=La%20Bombeta%20Barcelona&travelmode=transit\n\n✅ Tick it off in the a
+ pp: https://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 END:VEVENT
 BEGIN:VEVENT
@@ -230,22 +241,27 @@ BEGIN:VEVENT
 UID:m12@bcn26-crew.netlify.app
 DTSTAMP:20261205T080000Z
 DTSTART:20261207T173000Z
-DTEND:20261207T191500Z
-SUMMARY:M12 · Market Feast
+DTEND:20261207T204500Z
+SUMMARY:M12 · Market Feast & Lights
 LOCATION:La Boqueria\, Barcelona
 DESCRIPTION:💡 Stalls start closing around 20:00\, so head straight in.
-  Home: walk 10 min to Jaume I\, then L4 to Ciutadella | Vila Olímpica.\n
- ROUTE\n🚇 L3 · Espanya → Liceu (4 stops · ~8 min)\n🚶 Up La Rambl
- a to the market (~2 min)\n\nCHECKPOINTS\n☐ Through the stained-glass ga
- te\n☐ Tapas at a market bar\n☐ Fruit cup or juice for dessert\n\nFOOD
-  🦐 Bar Boqueria · Stalls 218–223 · Mon till 20:30\nOrder: Gambas a
-  la plancha (grilled prawns)\, Croquetas\, Pan con tomate\, Fritura de pe
- scado (mixed fried fish)\nDrinks: Caña or a glass of cava\nPrice: €18
- –25 pp\nAlt: Cheaper: fruit cups and juices €2–4\, empanadas ~€3 
- from the stalls.\n\n💶 Food only\n\n🗺️ Directions: https://www.goo
- gle.com/maps/dir/?api=1&origin=Pla%C3%A7a%20d'Espanya&destination=Mercat%
- 20de%20la%20Boqueria&travelmode=transit\n\n✅ Tick it off in the app: ht
- tps://bcn26-crew.netlify.app
+  Christmas bonus: after dinner\, stroll the lights up to Casa Batlló for
+  the 21:00 façade show (free\, 3 min). Then the L4 from Passeig de Gràc
+ ia goes straight home\, no change.\nROUTE\n🚇 L3 · Espanya → Liceu (
+ 4 stops · ~8 min)\n🚶 Up La Rambla to the market (~2 min)\n🚶 Lights
+  walk: La Rambla → Plaça de Catalunya → Passeig de Gràcia (~20 min\
+ , flat)\n🚇 L4 · Passeig de Gràcia → Ciutadella | Vila Olímpica (d
+ irect · 4 stops)\n\nCHECKPOINTS\n☐ Through the stained-glass gate\n☐
+  Tapas at a market bar\n☐ Fruit cup or juice for dessert\n☐ 🎄 Chri
+ stmas lights up La Rambla & Plaça de Catalunya\n☐ 🎄 Casa Batlló fa
+ çade show (21:00 or 21:30)\n\nFOOD 🦐 Bar Boqueria · Stalls 218–223
+  · Mon till 20:30\nOrder: Gambas a la plancha (grilled prawns)\, Croquet
+ as\, Pan con tomate\, Fritura de pescado (mixed fried fish)\nDrinks: Cañ
+ a or a glass of cava\nPrice: €18–25 pp\nAlt: Cheaper: fruit cups and 
+ juices €2–4\, empanadas ~€3 from the stalls.\n\n💶 Food only\n\n
+ 🗺️ Directions: https://www.google.com/maps/dir/?api=1&origin=Pla%C3%
+ A7a%20d'Espanya&destination=Mercat%20de%20la%20Boqueria&travelmode=transi
+ t\n\n✅ Tick it off in the app: https://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 END:VEVENT
 BEGIN:VEVENT

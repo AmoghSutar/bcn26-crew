@@ -358,25 +358,28 @@ const MISSIONS = [
     {id:"c", t:"Arc de Triomf: all 8 in one photo", i:{h:"Arc de Triomf", b:"Josep Vilaseca built this red-brick arch as the main gate to the 1888 Universal Exhibition. It doesn't celebrate a war. Its carved friezes welcome visitors to the city."}}],
   cost:"Free"},
 
-{ id:"m05", act:1, title:"Born Lights", day:"Sun 6 Dec", time:"17:00 – 18:45", art:"seagothic", sky:"dusk", ll:[41.3837,2.1820], place:"Santa Maria del Mar",
-  legs:[{m:"walk", t:"Arc de Triomf → El Born", d:"~12 min"}],
+{ id:"m05", act:1, title:"Born & Christmas Lights", day:"Sun 6 Dec", time:"17:00 – 19:45", art:"seagothic", sky:"dusk", ll:[41.3837,2.1820], place:"Santa Maria del Mar",
+  legs:[{m:"walk", t:"Arc de Triomf → El Born", d:"~12 min"},{m:"walk", t:"El Born → Cathedral (Christmas fair)", d:"~8 min"},{m:"walk", t:"Cathedral → Plaça de Sant Jaume", d:"~3 min"}],
   live:route("Arc de Triomf Barcelona","Basilica of Santa Maria del Mar","walking"),
   cps:[
     {id:"a", t:"Basílica de Santa Maria del Mar", i:{h:"Santa Maria del Mar", b:"Built in just 55 years (1329–1383), very fast for a Gothic church, so it's one pure style throughout. Dockworkers called bastaixos carried the stones on their backs from the Montjuïc quarry for free, and they're carved on the main doors. A visit inside costs about €8."}},
     {id:"b", t:"El Born Centre de Cultura", i:{h:"El Born market hall", b:"A 19th-century iron market hall. Under the glass floor you can see the excavated streets that were knocked down in 1714 to build the citadel. Entry to the hall is free."}},
-    {id:"c", t:"Vermut stop"}],
+    {id:"c", t:"Vermut stop"},
+    {id:"x1", t:"🎄 Fira de Santa Llúcia at the Cathedral", i:{h:"Fira de Santa Llúcia", b:"Barcelona's oldest Christmas fair, running since 1786. Look for the caganer, the little crouching figure Catalans hide in every nativity scene, and the Tió de Nadal, a smiling log that kids 'feed' and then hit with sticks on Christmas Eve until it 'poops' presents. Stalls are open until 21:00."}},
+    {id:"x2", t:"🎄 Postals de Nadal light show, Plaça de Sant Jaume (19:30 with music)", i:{h:"Christmas Capital 2026", b:"Barcelona is the European Capital of Christmas 2026. On the City Hall and Generalitat façades, artist Alba G. Corral live-draws a projection inspired by old Christmas cards, with live cello. Free. Sessions with sound at 18:30, 19:30 and 20:30."}}],
   food:{em:"🍸", place:"Bormuth", where:"Plaça Comercial 1 · opens 13:00 daily", order:["Patatas bravas","Chocos (fried cuttlefish)","Croquetas de bacalao (cod)"], drinks:"House vermut or a caña", price:"€8–12 pp", map:gm("Bormuth Barcelona Plaça Comercial 1")},
-  cost:"Church inside ~€8 (optional)"},
+  cost:"Free · church inside ~€8 (optional)", tip:"<b>Christmas bonus:</b> vermut at Bormuth around 18:00, Christmas fair at the Cathedral around 18:45, then be in Plaça de Sant Jaume for the <b>19:30 show with music.</b> All free, all within 10 minutes' walk."},
 
-{ id:"m06", act:1, title:"Beach Night", day:"Sun 6 Dec", time:"18:45 – 20:30", art:"beach", sky:"night", ll:[41.3806,2.1877], place:"Barceloneta → Nova Icària",
-  legs:[{m:"walk", t:"El Born → Barceloneta", d:"~15 min"},{m:"walk", t:"Seafront → Nova Icària → hostel", d:"~30 min along the beach"}],
-  live:route("Santa Maria del Mar Barcelona","La Bombeta Barcelona","walking"),
+{ id:"m06", act:1, title:"Beach Night", day:"Sun 6 Dec", time:"19:50 – 22:00", art:"beach", sky:"night", ll:[41.3806,2.1877], place:"Barceloneta → Nova Icària",
+  legs:[{m:"metro", line:"L4", t:"Jaume I → Barceloneta", d:"1 stop · saves the legs"},{m:"walk", t:"→ La Bombeta", d:"~8 min"},{m:"walk", t:"Seafront → Port Olímpic → hostel", d:"~30 min along the beach"}],
+  live:route("Plaça de Sant Jaume Barcelona","La Bombeta Barcelona","transit"),
   cps:[
     {id:"a", t:"Dinner in Barceloneta"},
     {id:"b", t:"Golden fish at the Olympic Port", i:{h:"Peix, the golden fish", b:"Frank Gehry's 56 m golden fish was built for the 1992 Olympics, when Barcelona rebuilt its whole seafront. Before that, factories and rail lines cut the city off from its beaches."}},
+    {id:"x1", t:"🎄 Christmas trees & the giant present at Port Olímpic"},
     {id:"c", t:"Nova Icària beach walk home"}],
   food:{em:"🍤", place:"La Bombeta", where:"Carrer de la Maquinista 3 · open Sundays till midnight", order:["Bombas (potato bombs, usually filled with minced meat)","Patatas bravas","Calamares a la romana","Pimientos de padrón"], drinks:"Beer or sangria by the glass", price:"€15–20 pp", map:gm("La Bombeta Barcelona"), alt:"Backup: Bar Jai-Ca, Carrer de Ginebra 13 (classic cheap tapas, open Sundays)."},
-  cost:"Food only"},
+  cost:"Food only", tip:"<b>Dinner at 20:00 is normal in Spain.</b> After dinner the beach walk passes the golden fish and Port Olímpic's eight Christmas trees, and ends right at the hostel. Too tired? L4 Barceloneta → Ciutadella | Vila Olímpica is one stop."},
 
 { id:"m07", act:2, title:"Gràcia Morning", day:"Mon 7 Dec", time:"08:00 – 09:25", art:"vicens", sky:"sunrise", ll:[41.4035,2.1508], place:"Casa Vicens",
   legs:[{m:"walk", t:"Hostel → Ciutadella | Vila Olímpica", d:"~7 min"},{m:"metro", line:"L4", t:"→ Passeig de Gràcia", d:"4 stops"},{m:"metro", line:"L3", t:"→ Fontana", d:"2 stops"},{m:"walk", t:"→ Casa Vicens", d:"~6 min"}],
@@ -427,15 +430,17 @@ const MISSIONS = [
     {id:"c", t:"City lights coming on"}],
   cost:"Free"},
 
-{ id:"m12", act:2, title:"Market Feast", day:"Mon 7 Dec", time:"18:30 – 20:15", art:"boqueria", sky:"evening", ll:[41.3817,2.1716], place:"La Boqueria",
-  legs:[{m:"metro", line:"L3", t:"Espanya → Liceu", d:"4 stops · ~8 min"},{m:"walk", t:"Up La Rambla to the market", d:"~2 min"}],
+{ id:"m12", act:2, title:"Market Feast & Lights", day:"Mon 7 Dec", time:"18:30 – 21:45", art:"boqueria", sky:"evening", ll:[41.3817,2.1716], place:"La Boqueria",
+  legs:[{m:"metro", line:"L3", t:"Espanya → Liceu", d:"4 stops · ~8 min"},{m:"walk", t:"Up La Rambla to the market", d:"~2 min"},{m:"walk", t:"Lights walk: La Rambla → Plaça de Catalunya → Passeig de Gràcia", d:"~20 min, flat"},{m:"metro", line:"L4", t:"Passeig de Gràcia → Ciutadella | Vila Olímpica", d:"direct · 4 stops"}],
   live:route("Plaça d'Espanya","Mercat de la Boqueria"),
   cps:[
     {id:"a", t:"Through the stained-glass gate", i:{h:"La Boqueria", b:"There's been a market here since at least 1217, first as stalls outside the city walls. The iron hall dates from 1914."}},
     {id:"b", t:"Tapas at a market bar"},
-    {id:"c", t:"Fruit cup or juice for dessert"}],
+    {id:"c", t:"Fruit cup or juice for dessert"},
+    {id:"x1", t:"🎄 Christmas lights up La Rambla & Plaça de Catalunya"},
+    {id:"x2", t:"🎄 Casa Batlló façade show (21:00 or 21:30)", i:{h:"Casa Batlló at Christmas", b:"For the Christmas season Casa Batlló runs a free façade show you watch from the pavement on Passeig de Gràcia. Shows run every half hour from 18:30 to 21:30 and last about three minutes."}}],
   food:{em:"🦐", place:"Bar Boqueria", where:"Stalls 218–223 · Mon till 20:30", order:["Gambas a la plancha (grilled prawns)","Croquetas","Pan con tomate","Fritura de pescado (mixed fried fish)"], drinks:"Caña or a glass of cava", price:"€18–25 pp", map:gm("Bar Boqueria Mercat de la Boqueria"), alt:"Cheaper: fruit cups and juices €2–4, empanadas ~€3 from the stalls."},
-  cost:"Food only", tip:"<b>Stalls start closing around 20:00,</b> so head straight in. Home: walk 10 min to Jaume I, then L4 to Ciutadella | Vila Olímpica."},
+  cost:"Food only", tip:"<b>Stalls start closing around 20:00,</b> so head straight in. <b>Christmas bonus:</b> after dinner, stroll the lights up to Casa Batlló for the 21:00 façade show (free, 3 min). Then the L4 from Passeig de Gràcia goes straight home, no change."},
 
 { id:"m13", act:3, title:"Gothic Dawn", day:"Tue 8 Dec", time:"08:30 – 10:00", art:"cathedral", sky:"sunrise", ll:[41.3840,2.1762], place:"Barcelona Cathedral",
   legs:[{m:"walk", t:"Check out with all bags → Ciutadella | Vila Olímpica", d:"~7 min"},{m:"metro", line:"L4", t:"→ Urquinaona", d:"4 stops"},{m:"walk", t:"→ Locker Barcelona, Carrer d'Estruc 36 (drop the 10 kg bag)", d:"~3 min · opens 09:00"},{m:"walk", t:"Down Portal de l'Àngel → Cathedral", d:"~7 min"}],
@@ -924,6 +929,12 @@ function renderIntel(){
     <li>✅ Sagrada Família · Mon 14:15 · 6 tickets in your own name, bring ID + student card · <a href="https://sagradafamilia.org/en/tickets" target="_blank" rel="noopener">buy more</a></li>
     <li>✅ Sant Pau · Tue 10:30 · all 8 · Kedar has the e-mail</li>
     <li>Bunkers del Carmel · free, no booking</li></ul></section>
+  <section class="icard"><h3>🎄 Christmas Capital 2026 bonuses</h3><ul>
+    <li><b>Sun ~18:45</b> · Fira de Santa Llúcia, Christmas fair at the Cathedral (till 21:00)</li>
+    <li><b>Sun 19:30</b> · Postals de Nadal light show with music, Plaça de Sant Jaume</li>
+    <li><b>Sun ~21:30</b> · Christmas trees at Port Olímpic, on the walk home</li>
+    <li><b>Mon ~20:15</b> · Lights walk La Rambla → Plaça de Catalunya → Passeig de Gràcia</li>
+    <li><b>Mon 21:00</b> · Casa Batlló façade show, free from the street</li></ul></section>
   <section class="icard"><h3>🚇 Getting around</h3><ul>
     <li><b>T-casual</b> €13 = 10 trips. One per person. Metro, bus, FGC and the R2 Nord airport train.</li>
     <li>Not valid on the <b>Aerobús</b> (~€7.75) or the L9 airport metro.</li>
