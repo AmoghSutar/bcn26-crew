@@ -124,22 +124,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:m07@bcn26-crew.netlify.app
 DTSTAMP:20261205T080000Z
-DTSTART:20261207T063000Z
-DTEND:20261207T081500Z
-SUMMARY:M07 · Gràcia Sunrise
+DTSTART:20261207T070000Z
+DTEND:20261207T082500Z
+SUMMARY:M07 · Gràcia Morning
 LOCATION:Casa Vicens\, Barcelona
-DESCRIPTION:💡 Sunrise is around 08:10\, so the walk starts in the dark
- . Golden light hits Gràcia just as you finish breakfast.\nROUTE\n🚶 Ho
- stel → Ciutadella | Vila Olímpica (~7 min)\n🚇 L4 · → Passeig de 
- Gràcia (4 stops)\n🚇 L3 · → Fontana (2 stops)\n🚶 → Casa Vicens
-  (~6 min)\n\nCHECKPOINTS\n☐ Breakfast in Gràcia\n☐ Casa Vicens from 
- outside\n☐ Wander Plaça del Sol & the little squares\n\nFOOD 🥐 Sant
- agloria Coffee & Bakery · Travessera de Gràcia 210 · opens 07:00\nOrde
- r: Croissant or a savoury empanada\, Tostada con tomate\nDrinks: Café co
- n leche\, cortado or fresh orange juice\nPrice: €4–7 pp\n\n💶 Free\
- n\n🗺️ Directions: https://www.google.com/maps/dir/?api=1&origin=Unit
- e%20Hostel%20Barcelona&destination=Casa%20Vicens%20Barcelona&travelmode=t
- ransit\n\n✅ Tick it off in the app: https://bcn26-crew.netlify.app
+DESCRIPTION:💡 Leave the hostel at 08:00 sharp. We're in Gràcia by ~08
+ :35: quick breakfast\, Casa Vicens from outside\, then the 20 min walk up
+  to Park Güell. Our tickets work from 09:30 to 10:00.\nROUTE\n🚶 Hoste
+ l → Ciutadella | Vila Olímpica (~7 min)\n🚇 L4 · → Passeig de Gr
+ àcia (4 stops)\n🚇 L3 · → Fontana (2 stops)\n🚶 → Casa Vicens (
+ ~6 min)\n\nCHECKPOINTS\n☐ Breakfast in Gràcia\n☐ Casa Vicens from ou
+ tside\n☐ Bonus if time: Plaça del Sol\n\nFOOD 🥐 Santagloria Coffee 
+ & Bakery · Travessera de Gràcia 210 · opens 07:00\nOrder: Croissant or
+  a savoury empanada\, Tostada con tomate\nDrinks: Café con leche\, corta
+ do or fresh orange juice\nPrice: €4–7 pp\n\n💶 Free\n\n🗺️ Dire
+ ctions: https://www.google.com/maps/dir/?api=1&origin=Unite%20Hostel%20Ba
+ rcelona&destination=Casa%20Vicens%20Barcelona&travelmode=transit\n\n✅ T
+ ick it off in the app: https://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 END:VEVENT
 BEGIN:VEVENT
@@ -154,10 +155,10 @@ DESCRIPTION:💡 Booked for 09:30. Tickets are only valid until 10:00\, s
  icens → Park Güell main gate (~20 min\, uphill)\n\nCHECKPOINTS\n☐ In
   with the 09:30 slot\n☐ The mosaic dragon on the stairs\n☐ Serpentine
   bench on the big terrace\n☐ Crew photo with the sea behind\n\n💶 €
- 18 · ✅ Booked (7 tickets)\n\n🗺️ Directions: https://www.google.co
- m/maps/dir/?api=1&origin=Casa%20Vicens%20Barcelona&destination=Park%20G%C
- 3%BCell%20main%20entrance&travelmode=walking\n\n✅ Tick it off in the ap
- p: https://bcn26-crew.netlify.app
+ 18 · ✅ Booked (all 8)\n\n🗺️ Directions: https://www.google.com/ma
+ ps/dir/?api=1&origin=Casa%20Vicens%20Barcelona&destination=Park%20G%C3%BC
+ ell%20main%20entrance&travelmode=walking\n\n✅ Tick it off in the app: h
+ ttps://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -255,19 +256,22 @@ DTEND:20261208T090000Z
 SUMMARY:M13 · Gothic Dawn
 LOCATION:Barcelona Cathedral\, Barcelona
 DESCRIPTION:💡 Pack on Monday night. We check out at 08:30 and don't co
- me back to the hostel. The shared 10 kg bag: take turns\, or drop it at a
-  luggage-storage spot near Plaça de Catalunya (Radical Storage\, Bounce\
- , LuggageHero). Leave for Sant Pau by 10:00.\nROUTE\n🚶 Check out with 
- all bags → Ciutadella | Vila Olímpica (~7 min)\n🚇 L4 · → Jaume I
-  (3 stops)\n\nCHECKPOINTS\n☐ Checked out\, all bags with us 🎒\n☐ C
- athedral façade\n☐ Pont del Bisbe\, the little bridge\n☐ Plaça Reia
- l lampposts\n☐ Palau Güell from outside\n☐ Churros & chocolate\n\nFO
- OD 🍫 La Pallaresa · Carrer de Petritxol 11 · opens 09:00\nOrder: Chu
- rros con chocolate\, Or a 'suizo' (hot chocolate with cream)\nDrinks: The
-  chocolate is the drink\nPrice: €6–8 pp\n\n💶 Free\n\n🗺️ Direc
- tions: https://www.google.com/maps/dir/?api=1&origin=Unite%20Hostel%20Bar
- celona&destination=Barcelona%20Cathedral&travelmode=transit\n\n✅ Tick i
- t off in the app: https://bcn26-crew.netlify.app
+ me back to the hostel. The shared 10 kg bag goes into Locker Barcelona (C
+ arrer d'Estruc 36\, opens 09:00\, one block from the Aerobús stop). Book
+  an L locker online the night before\, it's a bit cheaper. Leave for Sant
+  Pau by 10:00.\nROUTE\n🚶 Check out with all bags → Ciutadella | Vila
+  Olímpica (~7 min)\n🚇 L4 · → Urquinaona (4 stops)\n🚶 → Locker
+  Barcelona\, Carrer d'Estruc 36 (drop the 10 kg bag) (~3 min · opens 09:
+ 00)\n🚶 Down Portal de l'Àngel → Cathedral (~7 min)\n\nCHECKPOINTS\n
+ ☐ Checked out\, all bags with us 🎒\n☐ 10 kg bag in the locker (Est
+ ruc 36)\n☐ Cathedral façade\n☐ Pont del Bisbe\, the little bridge\n
+ ☐ Plaça Reial lampposts\n☐ Palau Güell from outside\n☐ Churros & 
+ chocolate\n\nFOOD 🍫 La Pallaresa · Carrer de Petritxol 11 · opens 09
+ :00\nOrder: Churros con chocolate\, Or a 'suizo' (hot chocolate with crea
+ m)\nDrinks: The chocolate is the drink\nPrice: €6–8 pp\n\n💶 Free\n
+ \n🗺️ Directions: https://www.google.com/maps/dir/?api=1&origin=Unite
+ %20Hostel%20Barcelona&destination=Barcelona%20Cathedral&travelmode=transi
+ t\n\n✅ Tick it off in the app: https://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 END:VEVENT
 BEGIN:VEVENT
@@ -329,13 +333,14 @@ DESCRIPTION:💡 Aim for the Aerobús by 15:45. That puts us at T2 before
   16:30\, well ahead of the 18:55 flight. Cheaper: R2 Nord train from Pass
  eig de Gràcia (covered by the T-casual).\nROUTE\n🚶 Down to El Carmel 
  metro (~15 min)\n🚇 L5 · El Carmel → Diagonal (~10 min)\n🚇 L3 · 
- Diagonal → Catalunya (2 stops)\n🚌 A2 · Aerobús: Plaça de Cataluny
- a → T2 (~35 min · every 5–10 min)\n\nCHECKPOINTS\n☐ Shared bag col
- lected (if stored)\n☐ Headcount 8/8 + passports\n☐ On the Aerobús to
-  T2\n\n💶 Aerobús ~€7.75 · storage a few € (optional)\n\n🗺️ 
- Directions: https://www.google.com/maps/dir/?api=1&origin=Bunkers%20del%2
- 0Carmel&destination=Barcelona%20Airport%20Terminal%202&travelmode=transit
- \n\n✅ Tick it off in the app: https://bcn26-crew.netlify.app
+ Diagonal → Catalunya (2 stops)\n🚶 → Locker Barcelona\, Estruc 36: 
+ grab the 10 kg bag (~3 min)\n🚌 A2 · Aerobús: Plaça de Catalunya →
+  T2 (~35 min · every 5–10 min)\n\nCHECKPOINTS\n☐ 10 kg bag out of th
+ e locker\n☐ Headcount 8/8 + passports\n☐ On the Aerobús to T2\n\n
+ 💶 Aerobús ~€7.75 · locker ~€8 shared\n\n🗺️ Directions: http
+ s://www.google.com/maps/dir/?api=1&origin=Bunkers%20del%20Carmel&destinat
+ ion=Barcelona%20Airport%20Terminal%202&travelmode=transit\n\n✅ Tick it 
+ off in the app: https://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 BEGIN:VALARM
 ACTION:DISPLAY
