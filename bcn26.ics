@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BCN 26//Quest Log//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BCN 26 · Barcelona trip
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:m01@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261206T060000Z
+DTEND:20261206T081500Z
+SUMMARY:M01 · Escape the Ruhr
+LOCATION:Dortmund Hbf
+DESCRIPTION:💡 Check DB Navigator the night before. ICE trains are fast
+ er but aren't covered by the Deutschlandticket.\nROUTE\n🚆 RE 6 · Dort
+ mund Hbf → Köln/Bonn Flughafen (Direct\, about 1 h 50 · roughly hourl
+ y · Deutschlandticket ✓)\n\nCHECKPOINTS\n☐ Crew assembled at Dortmun
+ d Hbf\n☐ On the RE 6 to Köln/Bonn Flughafen\n☐ At Köln/Bonn airport
+  by ~09:15\n\n💶 €0\n\n🗺️ Directions: https://www.google.com/map
+ s/dir/?api=1&origin=Dortmund%20Hbf&destination=K%C3%B6ln%2FBonn%20Flughaf
+ en%20station&travelmode=transit\n\n✅ Tick it off in the app: https://bc
+ n26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M01 · Escape the Ruhr
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m02@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261206T081500Z
+DTEND:20261206T123500Z
+SUMMARY:M02 · Wheels Up
+LOCATION:Köln/Bonn Airport (CGN)
+DESCRIPTION:💡 Boarding passes live in the Ryanair app. Check-in opens 
+ Sat 5 Dec at 11:25. Liquids over 100 ml go in the 10 kg bag.\nROUTE\n🚶
+  Station → Terminal (Indoor walk\, ~5 min)\n✈️ FR 2508 · CGN 11:25
+  → BCN 13:35 (2 h 10 · Ryanair · small underseat bag each)\n\nCHECKPO
+ INTS\n☐ Amogh drops the shared 10 kg bag (desk closes ~10:45)\n☐ Thro
+ ugh security\n☐ Boarded FR 2508 ✈️\n☐ Landed in Barcelona 🇪
+ 🇸\n\n💶 Paid\n\n✅ Tick it off in the app: https://bcn26-crew.netli
+ fy.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m03@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261206T123500Z
+DTEND:20261206T143000Z
+SUMMARY:M03 · Touchdown BCN
+LOCATION:Unite Hostel\, Av. d'Icària 145\, Barcelona
+DESCRIPTION:💡 Cheaper route: the R2 Nord train from T2 to Passeig de G
+ ràcia\, then L4. It's covered by the T-casual.\nROUTE\n🚌 A2 · Aerob
+ ús: T2 → Plaça de Catalunya (~35 min · every 5–10 min · ~€7.75 
+ (not on the T-casual))\n🚶 Plaça de Catalunya → Urquinaona (~5 min)\
+ n🚇 L4 · Urquinaona → Ciutadella | Vila Olímpica (3 stops · ~6 min
+ )\n🚶 To Unite Hostel\, Av. d'Icària 145 (~7 min)\n\nCHECKPOINTS\n☐ 
+ Everyone bought a T-casual (€13) at the airport\n☐ Aerobús + L4 done
+ \n☐ Checked in\, city tax paid (€13.20 each\, card)\n☐ Bags in\, pa
+ dlocks on\n\n💶 Aerobús ~€7.75 · tax €13.20\n\n🗺️ Directions
+ : https://www.google.com/maps/dir/?api=1&origin=Barcelona%20Airport%20Ter
+ minal%202&destination=Unite%20Hostel%20Barcelona%2C%20Av.%20d'Ic%C3%A0ria
+ %20145&travelmode=transit\n\n✅ Tick it off in the app: https://bcn26-cr
+ ew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m04@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261206T143000Z
+DTEND:20261206T160000Z
+SUMMARY:M04 · Park & Arch
+LOCATION:Arc de Triomf\, Barcelona
+DESCRIPTION:ROUTE\n🚶 Hostel → Parc de la Ciutadella (~15 min)\n\nCHE
+ CKPOINTS\n☐ The Cascada fountain\n☐ Find the stone mammoth\n☐ Arc d
+ e Triomf: all 8 in one photo\n\n💶 Free\n\n🗺️ Directions: https://
+ www.google.com/maps/dir/?api=1&origin=Unite%20Hostel%20Barcelona&destinat
+ ion=Parc%20de%20la%20Ciutadella&travelmode=walking\n\n✅ Tick it off in 
+ the app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m05@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261206T160000Z
+DTEND:20261206T174500Z
+SUMMARY:M05 · Born Lights
+LOCATION:Santa Maria del Mar\, Barcelona
+DESCRIPTION:ROUTE\n🚶 Arc de Triomf → El Born (~12 min)\n\nCHECKPOINT
+ S\n☐ Basílica de Santa Maria del Mar\n☐ El Born Centre de Cultura\n
+ ☐ Vermut stop\n\nFOOD 🍸 Bormuth · Plaça Comercial 1 · opens 13:00
+  daily\nOrder: Patatas bravas\, Chocos (fried cuttlefish)\, Croquetas de 
+ bacalao (cod)\nDrinks: House vermut or a caña\nPrice: €8–12 pp\n\n
+ 💶 Church inside ~€8 (optional)\n\n🗺️ Directions: https://www.go
+ ogle.com/maps/dir/?api=1&origin=Arc%20de%20Triomf%20Barcelona&destination
+ =Basilica%20of%20Santa%20Maria%20del%20Mar&travelmode=walking\n\n✅ Tick
+  it off in the app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m06@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261206T174500Z
+DTEND:20261206T193000Z
+SUMMARY:M06 · Beach Night
+LOCATION:Barceloneta → Nova Icària\, Barcelona
+DESCRIPTION:ROUTE\n🚶 El Born → Barceloneta (~15 min)\n🚶 Seafront 
+ → Nova Icària → hostel (~30 min along the beach)\n\nCHECKPOINTS\n☐
+  Dinner in Barceloneta\n☐ Golden fish at the Olympic Port\n☐ Nova Ic
+ ària beach walk home\n\nFOOD 🍤 La Bombeta · Carrer de la Maquinista 
+ 3 · open Sundays till midnight\nOrder: Bombas (potato bombs\, usually fi
+ lled with minced meat)\, Patatas bravas\, Calamares a la romana\, Pimient
+ os de padrón\nDrinks: Beer or sangria by the glass\nPrice: €15–20 pp
+ \nAlt: Backup: Bar Jai-Ca\, Carrer de Ginebra 13 (classic cheap tapas\, o
+ pen Sundays).\n\n💶 Food only\n\n🗺️ Directions: https://www.google
+ .com/maps/dir/?api=1&origin=Santa%20Maria%20del%20Mar%20Barcelona&destina
+ tion=La%20Bombeta%20Barcelona&travelmode=walking\n\n✅ Tick it off in th
+ e app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m07@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261207T063000Z
+DTEND:20261207T081500Z
+SUMMARY:M07 · Gràcia Sunrise
+LOCATION:Casa Vicens\, Barcelona
+DESCRIPTION:💡 Sunrise is around 08:10\, so the walk starts in the dark
+ . Golden light hits Gràcia just as you finish breakfast.\nROUTE\n🚶 Ho
+ stel → Ciutadella | Vila Olímpica (~7 min)\n🚇 L4 · → Passeig de 
+ Gràcia (4 stops)\n🚇 L3 · → Fontana (2 stops)\n🚶 → Casa Vicens
+  (~6 min)\n\nCHECKPOINTS\n☐ Breakfast in Gràcia\n☐ Casa Vicens from 
+ outside\n☐ Wander Plaça del Sol & the little squares\n\nFOOD 🥐 Sant
+ agloria Coffee & Bakery · Travessera de Gràcia 210 · opens 07:00\nOrde
+ r: Croissant or a savoury empanada\, Tostada con tomate\nDrinks: Café co
+ n leche\, cortado or fresh orange juice\nPrice: €4–7 pp\n\n💶 Free\
+ n\n🗺️ Directions: https://www.google.com/maps/dir/?api=1&origin=Unit
+ e%20Hostel%20Barcelona&destination=Casa%20Vicens%20Barcelona&travelmode=t
+ ransit\n\n✅ Tick it off in the app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m08@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261207T083000Z
+DTEND:20261207T101500Z
+SUMMARY:M08 · Dragon Park
+LOCATION:Park Güell\, Barcelona
+DESCRIPTION:💡 Booked for 09:30. Tickets are only valid until 10:00\, s
+ o don't be late. Kedar has the tickets in his e-mail.\nROUTE\n🚶 Casa V
+ icens → Park Güell main gate (~20 min\, uphill)\n\nCHECKPOINTS\n☐ In
+  with the 09:30 slot\n☐ The mosaic dragon on the stairs\n☐ Serpentine
+  bench on the big terrace\n☐ Crew photo with the sea behind\n\n💶 €
+ 18 · ✅ Booked (7 tickets)\n\n🗺️ Directions: https://www.google.co
+ m/maps/dir/?api=1&origin=Casa%20Vicens%20Barcelona&destination=Park%20G%C
+ 3%BCell%20main%20entrance&travelmode=walking\n\n✅ Tick it off in the ap
+ p: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M08 · Dragon Park
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m09@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261207T103000Z
+DTEND:20261207T125000Z
+SUMMARY:M09 · Gaudí Boulevard
+LOCATION:Passeig de Gràcia\, Barcelona
+DESCRIPTION:ROUTE\n🚌 24 · Park Güell → Passeig de Gràcia (~25 min
+  · T-casual ✓)\n\nCHECKPOINTS\n☐ La Pedrera (Casa Milà)\n☐ Casa B
+ atlló: spot the dragon roof\n☐ Lunch\n\nFOOD 🍕 Buenas Migas · Pass
+ eig de Gràcia 120 · open all day\nOrder: Two focaccia slices\, A salad 
+ to share\nDrinks: Homemade lemonade or coffee\nPrice: €8–12 pp\nAlt: 
+ If you can wait until 13:00: La Mostra\, Riera de Sant Miquel 11\, does a
+  menú del día for about €14–16 with a drink.\n\n💶 Outsides free\
+ n\n🗺️ Directions: https://www.google.com/maps/dir/?api=1&origin=Park
+ %20G%C3%BCell&destination=Casa%20Mil%C3%A0%20La%20Pedrera&travelmode=tran
+ sit\n\n✅ Tick it off in the app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m10@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261207T131500Z
+DTEND:20261207T150000Z
+SUMMARY:M10 · The Giant
+LOCATION:Sagrada Família\, Barcelona
+DESCRIPTION:💡 Booked for 14:15\, entrance on Carrer de la Marina. Tick
+ ets are in your own name: bring photo ID and your student card. Bags go t
+ hrough a scanner\, so travel light.\nROUTE\n🚇 L5 · Diagonal → Sagra
+ da Família (2 stops · ~5 min)\n\nCHECKPOINTS\n☐ In at 14:15 · Carrer
+  de la Marina entrance\n☐ Nativity façade\n☐ Stained-glass light ins
+ ide\n☐ Passion façade on the way out\n\n💶 €24 student · ✅ Book
+ ed (6 tickets)\n\n🗺️ Directions: https://www.google.com/maps/dir/?ap
+ i=1&origin=Diagonal%20metro%20Barcelona&destination=Sagrada%20Familia&tra
+ velmode=transit\n\n✅ Tick it off in the app: https://bcn26-crew.netlify
+ .app
+URL:https://bcn26-crew.netlify.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M10 · The Giant
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m11@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261207T151500Z
+DTEND:20261207T171500Z
+SUMMARY:M11 · Sunset Palace
+LOCATION:MNAC terraces\, Barcelona
+DESCRIPTION:ROUTE\n🚇 L5 · Sagrada Família → Diagonal (2 stops)\n
+ 🚇 L3 · Diagonal → Espanya (7 stops)\n🚶 Avinguda Maria Cristina +
+  outdoor escalators (~15 min up)\n\nCHECKPOINTS\n☐ Plaça d'Espanya & t
+ he Venetian Towers\n☐ MNAC terrace for the ~17:20 sunset\n☐ City ligh
+ ts coming on\n\n💶 Free\n\n🗺️ Directions: https://www.google.com/m
+ aps/dir/?api=1&origin=Sagrada%20Familia&destination=Museu%20Nacional%20d'
+ Art%20de%20Catalunya&travelmode=transit\n\n✅ Tick it off in the app: ht
+ tps://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m12@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261207T173000Z
+DTEND:20261207T191500Z
+SUMMARY:M12 · Market Feast
+LOCATION:La Boqueria\, Barcelona
+DESCRIPTION:💡 Stalls start closing around 20:00\, so head straight in.
+  Home: walk 10 min to Jaume I\, then L4 to Ciutadella | Vila Olímpica.\n
+ ROUTE\n🚇 L3 · Espanya → Liceu (4 stops · ~8 min)\n🚶 Up La Rambl
+ a to the market (~2 min)\n\nCHECKPOINTS\n☐ Through the stained-glass ga
+ te\n☐ Tapas at a market bar\n☐ Fruit cup or juice for dessert\n\nFOOD
+  🦐 Bar Boqueria · Stalls 218–223 · Mon till 20:30\nOrder: Gambas a
+  la plancha (grilled prawns)\, Croquetas\, Pan con tomate\, Fritura de pe
+ scado (mixed fried fish)\nDrinks: Caña or a glass of cava\nPrice: €18
+ –25 pp\nAlt: Cheaper: fruit cups and juices €2–4\, empanadas ~€3 
+ from the stalls.\n\n💶 Food only\n\n🗺️ Directions: https://www.goo
+ gle.com/maps/dir/?api=1&origin=Pla%C3%A7a%20d'Espanya&destination=Mercat%
+ 20de%20la%20Boqueria&travelmode=transit\n\n✅ Tick it off in the app: ht
+ tps://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m13@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261208T073000Z
+DTEND:20261208T090000Z
+SUMMARY:M13 · Gothic Dawn
+LOCATION:Barcelona Cathedral\, Barcelona
+DESCRIPTION:💡 Pack on Monday night. We check out at 08:30 and don't co
+ me back to the hostel. The shared 10 kg bag: take turns\, or drop it at a
+  luggage-storage spot near Plaça de Catalunya (Radical Storage\, Bounce\
+ , LuggageHero). Leave for Sant Pau by 10:00.\nROUTE\n🚶 Check out with 
+ all bags → Ciutadella | Vila Olímpica (~7 min)\n🚇 L4 · → Jaume I
+  (3 stops)\n\nCHECKPOINTS\n☐ Checked out\, all bags with us 🎒\n☐ C
+ athedral façade\n☐ Pont del Bisbe\, the little bridge\n☐ Plaça Reia
+ l lampposts\n☐ Palau Güell from outside\n☐ Churros & chocolate\n\nFO
+ OD 🍫 La Pallaresa · Carrer de Petritxol 11 · opens 09:00\nOrder: Chu
+ rros con chocolate\, Or a 'suizo' (hot chocolate with cream)\nDrinks: The
+  chocolate is the drink\nPrice: €6–8 pp\n\n💶 Free\n\n🗺️ Direc
+ tions: https://www.google.com/maps/dir/?api=1&origin=Unite%20Hostel%20Bar
+ celona&destination=Barcelona%20Cathedral&travelmode=transit\n\n✅ Tick i
+ t off in the app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m14@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261208T093000Z
+DTEND:20261208T104500Z
+SUMMARY:M14 · Art Nouveau Hospital
+LOCATION:Sant Pau\, Barcelona
+DESCRIPTION:💡 Booked for 10:30\, self-guided visit for all 8. Kedar ha
+ s the confirmation e-mail\, which you need on the day. Non-refundable. Un
+ der-25s: carry ID.\nROUTE\n🚇 L3 · Liceu → Diagonal (2 stops)\n🚇 
+ L5 · Diagonal → Sant Pau | Dos de Maig (4 stops)\n🚶 → main entran
+ ce (~3 min)\n\nCHECKPOINTS\n☐ Main pavilion & the golden hall\n☐ Tile
+ d domes from the garden\n☐ Look down Av. de Gaudí to the Sagrada Famí
+ lia\n\n💶 €17 · ages 12–24 €12.60 · ✅ Booked (all 8)\n\n🗺
+ ️ Directions: https://www.google.com/maps/dir/?api=1&origin=La%20Pallar
+ esa%20Barcelona&destination=Recinte%20Modernista%20de%20Sant%20Pau&travel
+ mode=transit\n\n✅ Tick it off in the app: https://bcn26-crew.netlify.ap
+ p
+URL:https://bcn26-crew.netlify.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M14 · Art Nouveau Hospital
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m15@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261208T110000Z
+DTEND:20261208T133000Z
+SUMMARY:M15 · Bunker View
+LOCATION:Bunkers del Carmel\, Barcelona
+DESCRIPTION:💡 It's a steep climb with bags\, so go slow. People live r
+ ight below\, so keep it quiet. Start heading down by 14:30.\nROUTE\n🚶 
+ Sant Pau → Guinardó | Hospital de Sant Pau (~5 min)\n🚶 Up Carrer de
+ l Telègraf to the top (~25 min uphill · lifts + escalators part of the 
+ way)\n\nCHECKPOINTS\n☐ Made it to the top 🥵\n☐ 360° view: sea\, S
+ agrada\, Montjuïc\n☐ Spot the hostel by the sea\n☐ Crew photo on the
+  gun platform\n\nFOOD 🥪 Picnic at the top · Buy it Monday evening: sh
+ ops are shut on the 8th\nOrder: Bocadillos or supermarket sandwiches\, Cr
+ isps and fruit\nDrinks: Water or soft drinks (no alcohol up here)\nPrice:
+  €5–8 pp\nAlt: Want a hot lunch? Eat near Plaça de Catalunya before 
+ the Aerobús.\n\n💶 Free\n\n🗺️ Directions: https://www.google.com/
+ maps/dir/?api=1&origin=Recinte%20Modernista%20de%20Sant%20Pau&destination
+ =Bunkers%20del%20Carmel&travelmode=walking\n\n✅ Tick it off in the app:
+  https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:m16@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261208T133000Z
+DTEND:20261208T151500Z
+SUMMARY:M16 · Airport Run
+LOCATION:Plaça de Catalunya\, Barcelona
+DESCRIPTION:💡 Aim for the Aerobús by 15:45. That puts us at T2 before
+  16:30\, well ahead of the 18:55 flight. Cheaper: R2 Nord train from Pass
+ eig de Gràcia (covered by the T-casual).\nROUTE\n🚶 Down to El Carmel 
+ metro (~15 min)\n🚇 L5 · El Carmel → Diagonal (~10 min)\n🚇 L3 · 
+ Diagonal → Catalunya (2 stops)\n🚌 A2 · Aerobús: Plaça de Cataluny
+ a → T2 (~35 min · every 5–10 min)\n\nCHECKPOINTS\n☐ Shared bag col
+ lected (if stored)\n☐ Headcount 8/8 + passports\n☐ On the Aerobús to
+  T2\n\n💶 Aerobús ~€7.75 · storage a few € (optional)\n\n🗺️ 
+ Directions: https://www.google.com/maps/dir/?api=1&origin=Bunkers%20del%2
+ 0Carmel&destination=Barcelona%20Airport%20Terminal%202&travelmode=transit
+ \n\n✅ Tick it off in the app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M16 · Airport Run
+TRIGGER:-PT20M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m17@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261208T153000Z
+DTEND:20261208T201500Z
+SUMMARY:M17 · Fly Home
+LOCATION:Barcelona Airport Terminal 2
+DESCRIPTION:💡 Return check-in opens Mon 7 Dec at 18:55. Set a reminder
+ \, because you'll be at the MNAC terrace.\nROUTE\n✈️ FR 2507 · BCN 1
+ 8:55 → CGN 21:15 (2 h 20 · Ryanair)\n\nCHECKPOINTS\n☐ Amogh drops th
+ e 10 kg bag (desk closes ~18:15)\n☐ Through security\n☐ Boarded FR 25
+ 07\n☐ Landed in Köln 🇩🇪\n\n💶 Paid\n\n✅ Tick it off in the a
+ pp: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M17 · Fly Home
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m18@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261208T201500Z
+DTEND:20261208T230000Z
+SUMMARY:M18 · Home Run
+LOCATION:Köln/Bonn Flughafen → Dortmund Hbf
+DESCRIPTION:ROUTE\n🚆 RE 6 · Köln/Bonn Flughafen → Dortmund Hbf (Di
+ rect\, about 1 h 50 · check late departures)\n\nCHECKPOINTS\n☐ On the 
+ train home\n☐ Dortmund Hbf. Quest complete 🏁\n\n💶 €0\n\n🗺️
+  Directions: https://www.google.com/maps/dir/?api=1&origin=K%C3%B6ln%2FBo
+ nn%20Flughafen%20station&destination=Dortmund%20Hbf&travelmode=transit\n\
+ n✅ Tick it off in the app: https://bcn26-crew.netlify.app
+URL:https://bcn26-crew.netlify.app
+END:VEVENT
+BEGIN:VEVENT
+UID:checkin-return@bcn26-crew.netlify.app
+DTSTAMP:20261205T080000Z
+DTSTART:20261207T175500Z
+DTEND:20261207T181000Z
+SUMMARY:✈️ Ryanair check-in opens · FR 2507 home
+LOCATION:Ryanair app
+DESCRIPTION:Online check-in for the flight home (BCN 18:55 → CGN 21:15\
+ , Tue 8 Dec) opens now. Everyone checks in and saves the boarding pass.
+URL:https://bcn26-crew.netlify.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Ryanair check-in opens · FR 2507 home
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
