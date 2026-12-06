@@ -53,19 +53,20 @@ DTSTART:20261206T123500Z
 DTEND:20261206T143000Z
 SUMMARY:M03 · Touchdown BCN
 LOCATION:Unite Hostel\, Av. d'Icària 145\, Barcelona
-DESCRIPTION:💡 Cheaper route: the R2 Nord train from T2 to Passeig de G
- ràcia\, then L4. It's covered by the T-casual.\nROUTE\n🚌 A2 · Aerob
- ús: T2 → Plaça de Catalunya (~35 min · every 5–10 min · ~€7.75 
- (not on the T-casual))\n🚶 Plaça de Catalunya → Urquinaona (~5 min)\
- n🚇 L4 · Urquinaona → Ciutadella | Vila Olímpica (3 stops · ~6 min
- )\n🚶 To Unite Hostel\, Av. d'Icària 145 (~7 min)\n\nCHECKPOINTS\n☐ 
- Everyone bought a T-casual (€13) at the airport\n☐ Aerobús + L4 done
- \n☐ Checked in\, city tax paid (€13.20 each\, card)\n☐ Bags in\, pa
- dlocks on\n\n💶 Aerobús ~€7.75 · tax €13.20\n\n🗺️ Directions
- : https://www.google.com/maps/dir/?api=1&origin=Barcelona%20Airport%20Ter
- minal%202&destination=Unite%20Hostel%20Barcelona%2C%20Av.%20d'Ic%C3%A0ria
- %20145&travelmode=transit\n\n✅ Tick it off in the app: https://bcn26-cr
- ew.netlify.app
+DESCRIPTION:💡 Don't take the orange L9 metro\, the T-casual doesn't wo
+ rk there. Backups: bus 46 + H16 (T-casual) or the Aerobús A2 to Plaça d
+ e Catalunya (€7.75).\nROUTE\n🚶 T2 → Renfe/Rodalies station (betwee
+ n T2A and T2B) (~5–10 min · buy T-casuals here)\n🚆 R2 Nord · Aerop
+ ort → Passeig de Gràcia (~25 min · every 30 min · T-casual ✓)\n
+ 🚇 L4 · Passeig de Gràcia → Ciutadella | Vila Olímpica (4 stops\, 
+ direction La Pau · same trip)\n🚶 To Unite Hostel\, Av. d'Icària 145 
+ (~7 min)\n\nCHECKPOINTS\n☐ Everyone bought a T-casual (€13) at the ai
+ rport\n☐ R2 Nord + L4 done\n☐ Checked in\, city tax paid (€13.20 ea
+ ch\, card)\n☐ Bags in\, padlocks on\n\n💶 1 T-casual trip · tax €1
+ 3.20\n\n🗺️ Directions: https://www.google.com/maps/dir/?api=1&origin
+ =Barcelona%20Airport%20Terminal%202&destination=Unite%20Hostel%20Barcelon
+ a%2C%20Av.%20d'Ic%C3%A0ria%20145&travelmode=transit\n\n✅ Tick it off in
+  the app: https://bcn26-crew.netlify.app
 URL:https://bcn26-crew.netlify.app
 END:VEVENT
 BEGIN:VEVENT

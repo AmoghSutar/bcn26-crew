@@ -337,17 +337,17 @@ const MISSIONS = [
 
 { id:"m03", act:1, title:"Touchdown BCN", day:"Sun 6 Dec", time:"13:35 – 15:30", art:"arrive", sky:"afternoon", ll:[41.3910,2.1963], place:"Unite Hostel",
   legs:[
-    {m:"bus", line:"A2", t:"Aerobús: T2 → Plaça de Catalunya", d:"~35 min · every 5–10 min · ~€7.75 (not on the T-casual)"},
-    {m:"walk", t:"Plaça de Catalunya → Urquinaona", d:"~5 min"},
-    {m:"metro", line:"L4", t:"Urquinaona → Ciutadella | Vila Olímpica", d:"3 stops · ~6 min"},
+    {m:"walk", t:"T2 → Renfe/Rodalies station (between T2A and T2B)", d:"~5–10 min · buy T-casuals here"},
+    {m:"train", line:"R2 Nord", t:"Aeroport → Passeig de Gràcia", d:"~25 min · every 30 min · T-casual ✓"},
+    {m:"metro", line:"L4", t:"Passeig de Gràcia → Ciutadella | Vila Olímpica", d:"4 stops, direction La Pau · same trip"},
     {m:"walk", t:"To Unite Hostel, Av. d'Icària 145", d:"~7 min"}],
   live:route("Barcelona Airport Terminal 2","Unite Hostel Barcelona, Av. d'Icària 145"),
   cps:[
     {id:"a", t:"Everyone bought a T-casual (€13) at the airport"},
-    {id:"b", t:"Aerobús + L4 done"},
+    {id:"b", t:"R2 Nord + L4 done"},
     {id:"c", t:"Checked in, city tax paid (€13.20 each, card)"},
     {id:"d", t:"Bags in, padlocks on"}],
-  cost:"Aerobús ~€7.75 · tax €13.20", tip:"<b>Cheaper route:</b> the R2 Nord train from T2 to Passeig de Gràcia, then L4. It's covered by the T-casual."},
+  cost:"1 T-casual trip · tax €13.20", tip:"<b>Don't take the orange L9 metro,</b> the T-casual doesn't work there. Backups: bus 46 + H16 (T-casual) or the Aerobús A2 to Plaça de Catalunya (€7.75)."},
 
 { id:"m04", act:1, title:"Park & Arch", day:"Sun 6 Dec", time:"15:30 – 17:00", art:"arc", sky:"golden", ll:[41.3911,2.1806], place:"Arc de Triomf",
   legs:[{m:"walk", t:"Hostel → Parc de la Ciutadella", d:"~15 min"}],
